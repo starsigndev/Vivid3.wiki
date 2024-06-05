@@ -1,20 +1,22 @@
-`module Vivid.Test`
+`module Vivid.Test
 
-`class TestClass`
+class TestClass
 
-    `int check = 1200;`
+    int check = 1200;
 
-    `func test(int a)`
+    func test(int a)
 
-       `debug(check);`
+       debug(check);
 
-    `end`
+    end
 
-    `func TestClass()`
+    func TestClass()
 
-        `test(255);`
+        test(255);
 
-    `end `
+    end 
 
-`end `
+end 
 
+
+`
